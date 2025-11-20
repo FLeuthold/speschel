@@ -1,0 +1,4 @@
+repository "Setup Guide In-Editor Tutorial/speschel@9072326293540@cloud"
+  path "/"
+    br "/main"
+    co "/main"
